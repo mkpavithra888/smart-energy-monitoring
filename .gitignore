@@ -24,3 +24,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+data/energy_clean.csv
+data/household_power_consumption.txt
