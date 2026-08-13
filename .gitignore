@@ -1,0 +1,26 @@
+# Python virtual environments
+venv/
+venv-linux/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Spark checkpoints
+checkpoints/
+
+# Generated Spark output
+output/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment/secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
